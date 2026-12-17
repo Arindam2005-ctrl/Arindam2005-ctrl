@@ -1,4 +1,4 @@
-# <p align="center">👋 Hey there! I'm Arindam Nath 🚀</p><br>
+# <p align="center">👋 Hey there! I'm Arindam Nath 🚀</p>
 <p align="center">🌌 Curious about technology, science, space exploration, AI, and the mysteries of the universe.
   Always eager to explore new ideas, learn different things, and discover how the world works. ⚙️
 </p><br>
