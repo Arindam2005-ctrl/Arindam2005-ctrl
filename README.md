@@ -1,5 +1,9 @@
-# <center>👋 Hey there! I'm Arindam Nath 🚀<br> </center>
-🌌 Curious about technology, science, space exploration, AI, and the mysteries of the universe. Always eager to explore new ideas, learn different things, and discover how the world works. ⚙️<br><br>
+# <p align="center">👋 Hey there! I'm Arindam Nath 🚀</p><br>
+
+<br> <p align="center">
+  🌌 Curious about technology, science, space exploration, AI, and the mysteries of the universe.<br>
+  Always eager to explore new ideas, learn different things, and discover how the world works. ⚙️
+</p>
 <br>🎓 3rd Year B.Tech Data Science Student at UEM Kolkata<br>🤖 Passionate about AI, Machine Learning & Data Science<br>🔭 Currently working on AI/ML & Data Analytics projects<br>👯 Looking to collaborate on AI, ML & Data Science projects<br>🌱 Learning Google Data Analytics, AI Agents, LLMs & Generative AI<br>💬 Ask me about Python, SQL, Machine Learning & Data Analytics<br>🏆 Hackathon Winner | Love building innovative, real-world solutions!
 
 
